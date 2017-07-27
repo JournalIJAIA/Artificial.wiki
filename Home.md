@@ -1,4 +1,4 @@
-<p align="center"><span style="font-size: xx-small;"><span style="color: #ff0000;">International Journal of Artificial Intelligence & Applications (IJAIA)</span></span></p>
+<p align="center"><span style="font-size: xx-small;"><span style="color: #ff0000;"><strong>International Journal of Artificial Intelligence & Applications (IJAIA)</strong></span></span></p>
 <p align="center"><span style="color: #0000a0;"><span style="font-size: small;"><strong><a href="http://www.airccse.org/journal/ijaia/ijaia.html">http://www.airccse.org/journal/ijaia/ijaia.html</a></strong></span></span></p>
 
 <h3 style="color: #66c;"><strong>Call for Papers</strong></h3>
