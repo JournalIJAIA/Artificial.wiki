@@ -68,7 +68,7 @@ Lorena Kodra and Elinda Kajo Mece, Polytechnic University of Tirana, Albania
 <table class="show" align="center" width="100%" ></tbody>
 <tr>
 <td>
-<a href="http://aircconline.com/ijaia/V8N1/8117ijaia01.pdf">Rule-Based Inferencing System for Infertility Diagnosis in Women
+<a href="http://aircconline.com/ijaia/V8N1/8117ijaia01.pdf">Rule-Based Inferencing System for Infertility Diagnosis in Women</a><br>Khumukcham Robindro and Kshetrimayum Nilakanta, Manipur University, India
 </td>
 </tr>
 </tbody>
