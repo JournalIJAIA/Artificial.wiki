@@ -1,10 +1,9 @@
 
-``### **International Journal of Artificial Intelligence & Applications (IJAIA)**``
+### **International Journal of Artificial Intelligence & Applications (IJAIA)**
 
-``### **http://www.airccse.org/journal/ijaia/ijaia.html**``
+### **http://www.airccse.org/journal/ijaia/ijaia.html**
 
-``### **ISSN : 0975-900X ( Online ); 0976-2191 (Print)**``
-***
+### **ISSN : 0975-900X ( Online ); 0976-2191 (Print)**
 
 
 ### **Scope & Topics**
